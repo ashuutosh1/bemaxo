@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-bemaxo-dev-e1575-authRole",
+      "UnauthRoleArn": "arn:aws:iam::658362403400:role/amplify-bemaxo-dev-e1575-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::658362403400:role/amplify-bemaxo-dev-e1575-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-bemaxo-dev-e1575-deployment",
+      "UnauthRoleName": "amplify-bemaxo-dev-e1575-unauthRole",
+      "StackName": "amplify-bemaxo-dev-e1575",
+      "StackId": "arn:aws:cloudformation:ap-south-1:658362403400:stack/amplify-bemaxo-dev-e1575/147c9bd0-40f2-11f1-9c3e-0adb57922049",
+      "AmplifyAppId": "d2jf54r3ixcq06"
+    },
+    "categories": {
+      "auth": {
+        "bemaxoeae3d463": {}
+      },
+      "api": {
+        "bemaxo": {}
+      }
+    }
+  }
+}

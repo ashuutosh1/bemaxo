@@ -1,0 +1,22 @@
+type User
+  @model
+  @auth(
+    rules: [
+      { allow: owner, operations: [create, update, delete, read] }
+      { allow: public, provider: apiKey, operations: [read] }
+    ]
+  ) {
+  id: ID!
+  username: String! @index(name: "byUsername", queryField: "userByUsername")
+  email: String!
+  phone: String
+  fullName: String
+  bio: String
+  avatarUrl: String
+  followersCount: Int!
+  followingCount: Int!
+  postsCount: Int!
+  isVerified: Boolean!
+  createdAt: AWSDateTime!
+  updatedAt: AWSDateTime!
+}
